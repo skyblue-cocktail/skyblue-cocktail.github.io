@@ -1,57 +1,165 @@
 <!doctype html>
-<html lang="en">
+<html lang="ko">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Healing Canvas</title>
-<style>body{font-family:-apple-system,BlinkMacSystemFont,sans-serif;max-width:680px;margin:0 auto;padding:48px 24px;background:#fff8ed;color:#365b62}h1{font-weight:500}p{line-height:1.6}</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Team SkyBlue Cocktail</title>
+
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: #f7f4ed;
+      --card: rgba(255, 255, 255, 0.82);
+      --text: #294f56;
+      --subtext: #5f7478;
+      --border: rgba(41, 79, 86, 0.14);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #101718;
+        --card: rgba(255, 255, 255, 0.06);
+        --text: #d8eeee;
+        --subtext: #a9bbbb;
+        --border: rgba(255, 255, 255, 0.12);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 48px 20px;
+      font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+      background: var(--background);
+      color: var(--text);
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 40px;
+    }
+
+    h1 {
+      margin: 0 0 14px;
+      font-size: clamp(36px, 7vw, 58px);
+      font-weight: 650;
+      letter-spacing: -0.04em;
+    }
+
+    header p {
+      margin: 0;
+      color: var(--subtext);
+      font-size: 18px;
+      line-height: 1.7;
+    }
+
+    h2 {
+      margin-top: 42px;
+      font-size: 23px;
+    }
+
+    .apps {
+      display: grid;
+      gap: 14px;
+    }
+
+    .app-card {
+      padding: 20px;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      background: var(--card);
+    }
+
+    .app-card h3 {
+      margin: 0 0 8px;
+      font-size: 20px;
+    }
+
+    .app-card p {
+      margin: 0;
+      color: var(--subtext);
+      line-height: 1.6;
+    }
+
+    footer {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      color: var(--subtext);
+      line-height: 1.8;
+    }
+
+    a {
+      color: var(--text);
+      font-weight: 600;
+    }
+  </style>
 </head>
-<body><h1>Healing Canvas</h1><p># Team SkyBlue Cocktail
 
-Welcome to Team SkyBlue Cocktail.
+<body>
+  <main>
+    <header>
+      <h1>Team SkyBlue Cocktail</h1>
 
-Thank you for using our applications.
+      <p>
+        Welcome to Team SkyBlue Cocktail.<br>
+        We create useful, relaxing and accessible applications.
+      </p>
+    </header>
 
-## Our Apps
+    <section>
+      <h2>Our Apps</h2>
 
-🎨 **Healing Canvas**
+      <div class="apps">
+        <article class="app-card">
+          <h3>💒 Mission Bible</h3>
+          <p>Korean-first multilingual Bible application.</p>
+        </article>
 
-> Relaxing block puzzle game.
-> 
+        <article class="app-card">
+          <h3>🎨 Healing Canvas</h3>
+          <p>A calm falling-block puzzle where every completed line paints a new canvas.</p>
+        </article>
 
-🌏 **안녕 인도네시아**
+        <article class="app-card">
+          <h3>🌏 안녕 인도네시아</h3>
+          <p>인도네시아 생활, 여행, 비자와 실용 정보를 제공하는 애플리케이션입니다.</p>
+        </article>
 
-> Indonesia travel & daily life guide.
-> 
+        <article class="app-card">
+          <h3>🎤 소리책</h3>
+          <p>노래와 음악 정보를 편리하게 찾아볼 수 있는 애플리케이션입니다.</p>
+        </article>
 
-🎤 **소리책**
+        <article class="app-card">
+          <h3>🛩️ Sky Rush</h3>
+          <p>World-tour themed sky shooting game.</p>
+        </article>
+      </div>
+    </section>
 
-> Karaoke song search application.
-> 
+    <footer>
+      <strong>Support & Contact</strong><br>
+      <a href="mailto:kyungryul.kim@gmail.com">
+        kyungryul.kim@gmail.com
+      </a>
 
-💒 Mission Bible
-
-> Korean-first multilingual Bible
-> 
-
-🛩️ Sky Rush
-
-> World Tour Sky Shooter
-> 
-
-📧 Contact
-
-kyungryul.kim@gmail.com
-
-안녕 인도네시아 — 지원 및 개인정보처리방침
-
-소리책 — 지원 및 개인정보처리방침
-
-Healing Canvas
-
-**Sky Rush : Wings of Freedom**
-
-Mission Bible
-
-Sky Rush</p></body>
+      <p>
+        © 2026 Team SkyBlue Cocktail. All rights reserved.
+      </p>
+    </footer>
+  </main>
+</body>
 </html>
