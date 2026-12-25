@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>エーテルウィング：世界30か国を飛ぶ飛行機シューティング</title>
+<meta name="description" content="世界30か国の空を飛ぶ、片手で遊べる縦スクロールシューティングゲーム。国ごとに違う背景とボス、強化できる8機の機体。iPhone・iPadで無料（広告・アプリ内課金あり）。">
+<link rel="canonical" href="https://skyblue-cocktail.github.io/aetherwing/ja/">
+<link rel="alternate" hreflang="ja" href="https://skyblue-cocktail.github.io/aetherwing/ja/">
+<link rel="alternate" hreflang="en" href="https://skyblue-cocktail.github.io/aetherwing/en/">
+<link rel="alternate" hreflang="x-default" href="https://skyblue-cocktail.github.io/aetherwing/en/">
+<meta property="og:type" content="website"><meta property="og:title" content="エーテルウィング：世界30か国を飛ぶ飛行機シューティング"><meta property="og:description" content="世界30か国の空を飛ぶ、片手で遊べる縦スクロールシューティングゲーム。国ごとに違う背景とボス、強化できる8機の機体。iPhone・iPadで無料（広告・アプリ内課金あり）。">
+<meta property="og:image" content="https://skyblue-cocktail.github.io/aetherwing/img/og.jpg"><meta property="og:url" content="https://skyblue-cocktail.github.io/aetherwing/ja/"><meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@aetherwing_game">
+<meta name="apple-itunes-app" content="app-id=6795069911">
+<link rel="icon" href="../img/icon.webp"><link rel="apple-touch-icon" href="../img/icon.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap">
+<style>*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 var(--body);overflow-x:clip}
+:lang(ja){word-break:auto-phrase;line-break:strict}:lang(en) body,body:lang(en){line-height:1.6}
+img,video{display:block;max-width:100%}h1,h2,h3{font-family:var(--head);font-weight:var(--hw);margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.4vw,60px);line-height:1.22}h2{font-size:clamp(27px,3.8vw,42px);line-height:1.28}h3{font-size:20px;line-height:1.4}
+p{margin:0;max-width:40em;text-wrap:pretty}h2+p{margin-top:12px}a{color:inherit}ul,ol{list-style:none;margin:0;padding:0}
+.band{padding-block:clamp(52px,7vw,104px);padding-inline:max(5vw,20px)}.in{max-width:1180px;margin-inline:auto}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;padding:10px max(5vw,20px);font-size:15px}nav a{text-decoration:none;padding:10px 0;min-height:44px}nav a:hover{text-decoration:underline}nav .lang{margin-left:auto;font-weight:700}
+.get{display:inline-block;background:var(--cta);color:var(--ctaink);font-weight:700;font-size:18px;text-decoration:none;padding:15px 30px;border-radius:99px;line-height:1.4}a.get:hover{filter:brightness(1.08)}
+.fine{font-size:14px;line-height:1.6;opacity:.86}:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+footer{padding:34px max(5vw,20px) 44px;font-size:14px;display:flex;flex-wrap:wrap;gap:8px 24px;background:var(--foot);color:var(--footink)}footer span{margin-right:auto}
+.shot{border-radius:34px;border:7px solid var(--case);width:min(300px,100%);height:auto}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+:root{--bg:#1467c8;--ink:#fff;--cta:#d93a26;--ctaink:#fff;--foot:#0b3f86;--footink:#fff;--case:#0b2f63;--head:"Dela Gothic One","Hiragino Kaku Gothic StdN",sans-serif;--hw:400;--body:"Zen Kaku Gothic New","Hiragino Sans",system-ui,sans-serif}
+body{font-weight:500}.hero{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);min-height:min(780px,88vh)}.hero .t{padding:clamp(30px,5vw,72px) max(5vw,20px);display:grid;align-content:center;gap:24px;justify-items:start}
+.hero .p{background:url(../img/hero.webp) 50% 38%/cover;clip-path:polygon(9% 0,100% 0,100% 100%,0 100%)}
+.route{background:#fff;color:#0c2f5e;padding-inline:0}.route .in{padding-inline:max(5vw,20px);max-width:none;display:grid;gap:12px}
+.strip{display:flex;gap:12px;overflow-x:auto;padding:30px max(5vw,20px) 18px;scroll-snap-type:x proximity}.strip li{flex:none;width:210px;scroll-snap-align:center;position:relative}.strip img{width:210px;height:350px;object-fit:cover;border-radius:14px}
+.strip b{display:block;margin-top:10px;font-size:16px;line-height:1.3}
+.boss{background:#0d5fbd}.two{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(30px,6vw,90px);align-items:center}.two video{width:min(330px,82vw);height:auto;aspect-ratio:540/890;object-fit:cover;background:#0b2f63;border-radius:26px;border:7px solid var(--case)}
+dl{margin:30px 0 0;display:grid;gap:18px}dt{font:700 21px/1.4 var(--body)}dd{margin:4px 0 0;max-width:32em}
+.fleet{background:#bfe3f7;color:#0c2f5e}.planes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 22px;margin-top:38px}.planes img{height:150px;width:100%;object-fit:contain;filter:drop-shadow(0 14px 8px #0c2f5e40)}.planes b{display:block;margin-top:14px;text-align:center;line-height:1.3}.planes span{display:block;text-align:center;font-size:14px}
+.end{background:#d93a26;--cta:#fff;--ctaink:#b02a18;text-align:center}.end .in{display:grid;gap:22px;justify-items:center}.end img{width:112px;border-radius:25px}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr);min-height:0}.hero .p{order:-1;height:min(92vw,56vh);clip-path:polygon(0 0,100% 0,100% 92%,0 100%)}.two{grid-template-columns:minmax(0,1fr);justify-items:center}.planes{grid-template-columns:repeat(2,minmax(0,1fr))}.planes img{height:118px}.strip li,.strip img{width:168px}.strip img{height:280px}}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["VideoGame", "MobileApplication"], "name": "エーテルウィング", "operatingSystem": "iOS", "applicationCategory": "GameApplication", "description": "世界30か国の空を飛ぶ、片手で遊べる縦スクロールシューティングゲーム。国ごとに違う背景とボス、強化できる8機の機体。iPhone・iPadで無料（広告・アプリ内課金あり）。", "image": "https://skyblue-cocktail.github.io/aetherwing/img/og.jpg", "author": {"@type": "Organization", "name": "SkyBlue Cocktail"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "url": "https://apps.apple.com/jp/app/id6795069911"}</script>
+</head>
+<body>
+<nav><a href="../../healing-canvas/ja/index.html">ヒーリングキャンバス</a><a href="../../moon-bunny/ja/index.html">月うさぎのお餅屋さん</a><a class="lang" href="../en/index.html" lang="en" hreflang="en">English</a></nav>
+<main>
+<header class="hero"><div class="t"><h1>世界30か国の空を、飛びまわれ。</h1>
+<p>『エーテルウィング』は、指でなぞるだけで遊べる縦スクロールシューティング。国が変わるたびに、空も敵も変わります。</p>
+<a class="get" href="https://apps.apple.com/jp/app/id6795069911">App Storeで無料ダウンロード</a><p class="fine">iPhone・iPad対応、iOS 15.6以降。広告とアプリ内課金があります。</p></div>
+<div class="p" role="img" aria-label="青い飛行機に乗った笑顔のパイロット"></div></header>
+<section class="band route"><div class="in"><h2>30ステージで、30か国をめぐる。</h2><p>1ステージに1か国。横にスワイプして、これから飛ぶ空をのぞいてみてください。</p></div>
+<ol class="strip" tabindex="0" aria-label="30か国のステージ一覧"><li><img src="../img/s01.webp" alt="ギリシャステージの空" width="420" height="700" loading="lazy"><b>ギリシャ</b></li><li><img src="../img/s02.webp" alt="イタリアステージの空" width="420" height="700" loading="lazy"><b>イタリア</b></li><li><img src="../img/s03.webp" alt="メキシコステージの空" width="420" height="700" loading="lazy"><b>メキシコ</b></li><li><img src="../img/s04.webp" alt="トルコステージの空" width="420" height="700" loading="lazy"><b>トルコ</b></li><li><img src="../img/s05.webp" alt="フランスステージの空" width="420" height="700" loading="lazy"><b>フランス</b></li><li><img src="../img/s06.webp" alt="インドステージの空" width="420" height="700" loading="lazy"><b>インド</b></li><li><img src="../img/s07.webp" alt="ニュージーランドステージの空" width="420" height="700" loading="lazy"><b>ニュージーランド</b></li><li><img src="../img/s08.webp" alt="エジプトステージの空" width="420" height="700" loading="lazy"><b>エジプト</b></li><li><img src="../img/s09.webp" alt="スペインステージの空" width="420" height="700" loading="lazy"><b>スペイン</b></li><li><img src="../img/s10.webp" alt="タイステージの空" width="420" height="700" loading="lazy"><b>タイ</b></li><li><img src="../img/s11.webp" alt="ブラジルステージの空" width="420" height="700" loading="lazy"><b>ブラジル</b></li><li><img src="../img/s12.webp" alt="オランダステージの空" width="420" height="700" loading="lazy"><b>オランダ</b></li><li><img src="../img/s13.webp" alt="ベトナムステージの空" width="420" height="700" loading="lazy"><b>ベトナム</b></li><li><img src="../img/s14.webp" alt="スイスステージの空" width="420" height="700" loading="lazy"><b>スイス</b></li><li><img src="../img/s15.webp" alt="モロッコステージの空" width="420" height="700" loading="lazy"><b>モロッコ</b></li><li><img src="../img/s16.webp" alt="カナダステージの空" width="420" height="700" loading="lazy"><b>カナダ</b></li><li><img src="../img/s17.webp" alt="ポルトガルステージの空" width="420" height="700" loading="lazy"><b>ポルトガル</b></li><li><img src="../img/s18.webp" alt="インドネシアステージの空" width="420" height="700" loading="lazy"><b>インドネシア</b></li><li><img src="../img/s19.webp" alt="ドイツステージの空" width="420" height="700" loading="lazy"><b>ドイツ</b></li><li><img src="../img/s20.webp" alt="ペルーステージの空" width="420" height="700" loading="lazy"><b>ペルー</b></li><li><img src="../img/s21.webp" alt="オーストラリアステージの空" width="420" height="700" loading="lazy"><b>オーストラリア</b></li><li><img src="../img/s22.webp" alt="チェコステージの空" width="420" height="700" loading="lazy"><b>チェコ</b></li><li><img src="../img/s23.webp" alt="フィリピンステージの空" width="420" height="700" loading="lazy"><b>フィリピン</b></li><li><img src="../img/s24.webp" alt="イギリスステージの空" width="420" height="700" loading="lazy"><b>イギリス</b></li><li><img src="../img/s25.webp" alt="アルゼンチンステージの空" width="420" height="700" loading="lazy"><b>アルゼンチン</b></li><li><img src="../img/s26.webp" alt="オーストリアステージの空" width="420" height="700" loading="lazy"><b>オーストリア</b></li><li><img src="../img/s27.webp" alt="南アフリカステージの空" width="420" height="700" loading="lazy"><b>南アフリカ</b></li><li><img src="../img/s28.webp" alt="ノルウェーステージの空" width="420" height="700" loading="lazy"><b>ノルウェー</b></li><li><img src="../img/s29.webp" alt="日本ステージの空" width="420" height="700" loading="lazy"><b>日本</b></li><li><img src="../img/s30.webp" alt="韓国ステージの空" width="420" height="700" loading="lazy"><b>韓国</b></li></ol></section>
+<section class="band boss"><div class="in two"><div><h2>どの国にも、大きなボスが待っている。</h2>
+<dl><div><dt>なぞって飛ぶ</dt><dd>指の動きに機体がついてきます。攻撃は自動なので、よけることに集中できます。</dd></div>
+<div><dt>2回タップで急降下</dt><dd>弾の雨に囲まれたら、急降下で切り抜けましょう。</dd></div>
+<div><dt>3回タップでボム</dt><dd>数に限りがあります。使いどころはあなた次第。</dd></div></dl></div>
+<video src="../img/play_ja.mp4" poster="../img/poster_ja.jpg" controls playsinline preload="none" width="540" height="890" aria-label="ゲームプレイ動画"></video></div></section>
+<section class="band fleet"><div class="in"><h2>コインをためて、8機をそろえよう。</h2><p>HP、速度、攻撃力、ミサイルは機体ごとに強化できます。</p><ul class="planes"><li><img src="../img/p_sky_sparrow.webp" alt="" loading="lazy"><b lang="en">Sky Sparrow</b><span>HP 5・速度 100・攻撃 100</span></li><li><img src="../img/p_azure_falcon.webp" alt="" loading="lazy"><b lang="en">Azure Falcon</b><span>HP 5・速度 105・攻撃 108</span></li><li><img src="../img/p_ivory_lark.webp" alt="" loading="lazy"><b lang="en">Ivory Lark</b><span>HP 6・速度 112・攻撃 122</span></li><li><img src="../img/p_golden_comet.webp" alt="" loading="lazy"><b lang="en">Golden Comet</b><span>HP 7・速度 126・攻撃 135</span></li><li><img src="../img/p_verdant_owl.webp" alt="" loading="lazy"><b lang="en">Verdant Owl</b><span>HP 8・速度 110・攻撃 128</span></li><li><img src="../img/p_canyon_shrike.webp" alt="" loading="lazy"><b lang="en">Canyon Shrike</b><span>HP 8・速度 126・攻撃 151</span></li><li><img src="../img/p_crimson_kite.webp" alt="" loading="lazy"><b lang="en">Crimson Kite</b><span>HP 9・速度 128・攻撃 158</span></li><li><img src="../img/p_celestine_aurora.webp" alt="" loading="lazy"><b lang="en">Celestine Aurora</b><span>HP 9・速度 132・攻撃 166</span></li></ul></div></section>
+<section class="band end"><div class="in"><img src="../img/icon.webp" alt="" loading="lazy"><h2>次の空へ、飛び立とう。</h2><a class="get" href="https://apps.apple.com/jp/app/id6795069911">App Storeで無料ダウンロード</a></div></section></main>
+<footer><span>© 2026 SkyBlue Cocktail</span><a href="https://x.com/aetherwing_game">X @aetherwing_game</a><a href="https://skyblue-cocktail.github.io/aetherwing-privacy.html">プライバシーポリシー</a><a href="https://skyblue-cocktail.github.io/">お問い合わせ</a></footer>
+
+</body>
+</html>
