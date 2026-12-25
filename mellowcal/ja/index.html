@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MellowCal：かわいいイラストのカレンダーアプリ</title>
+<meta name="description" content="予定を書くとイラストがつくカレンダーアプリ。12色のテーマ、大きな文字のシンプルモード、ウィジェット。全機能無料（広告あり）。iPhone・iPad向けに近日公開。">
+<link rel="canonical" href="https://skyblue-cocktail.github.io/mellowcal/ja/">
+<link rel="alternate" hreflang="ja" href="https://skyblue-cocktail.github.io/mellowcal/ja/">
+<link rel="alternate" hreflang="en" href="https://skyblue-cocktail.github.io/mellowcal/en/">
+<link rel="alternate" hreflang="x-default" href="https://skyblue-cocktail.github.io/mellowcal/en/">
+<meta property="og:type" content="website"><meta property="og:title" content="MellowCal：かわいいイラストのカレンダーアプリ"><meta property="og:description" content="予定を書くとイラストがつくカレンダーアプリ。12色のテーマ、大きな文字のシンプルモード、ウィジェット。全機能無料（広告あり）。iPhone・iPad向けに近日公開。">
+<meta property="og:image" content="https://skyblue-cocktail.github.io/mellowcal/img/og.jpg"><meta property="og:url" content="https://skyblue-cocktail.github.io/mellowcal/ja/"><meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="../img/icon.webp"><link rel="apple-touch-icon" href="../img/icon.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kiwi+Maru:wght@500&family=Zen+Maru+Gothic:wght@500;700&display=swap">
+<style>*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 var(--body);overflow-x:clip}
+:lang(ja){word-break:auto-phrase;line-break:strict}:lang(en) body,body:lang(en){line-height:1.6}
+img,video{display:block;max-width:100%}h1,h2,h3{font-family:var(--head);font-weight:var(--hw);margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.4vw,60px);line-height:1.22}h2{font-size:clamp(27px,3.8vw,42px);line-height:1.28}h3{font-size:20px;line-height:1.4}
+p{margin:0;max-width:40em;text-wrap:pretty}h2+p{margin-top:12px}a{color:inherit}ul,ol{list-style:none;margin:0;padding:0}
+.band{padding-block:clamp(52px,7vw,104px);padding-inline:max(5vw,20px)}.in{max-width:1180px;margin-inline:auto}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;padding:10px max(5vw,20px);font-size:15px}nav a{text-decoration:none;padding:10px 0;min-height:44px}nav a:hover{text-decoration:underline}nav .lang{margin-left:auto;font-weight:700}
+.get{display:inline-block;background:var(--cta);color:var(--ctaink);font-weight:700;font-size:18px;text-decoration:none;padding:15px 30px;border-radius:99px;line-height:1.4}a.get:hover{filter:brightness(1.08)}
+.fine{font-size:14px;line-height:1.6;opacity:.86}:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+footer{padding:34px max(5vw,20px) 44px;font-size:14px;display:flex;flex-wrap:wrap;gap:8px 24px;background:var(--foot);color:var(--footink)}footer span{margin-right:auto}
+.shot{border-radius:34px;border:7px solid var(--case);width:min(300px,100%);height:auto}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+:root{--bg:#fbdade;--ink:#4a2c35;--cta:#a8405f;--ctaink:#fff;--foot:#4a2c35;--footink:#fff3ee;--case:#4a2c35;--head:"Kiwi Maru","Hiragino Maru Gothic ProN",serif;--hw:500;--body:"Zen Maru Gothic","Hiragino Maru Gothic ProN",system-ui,sans-serif}
+body{font-weight:500}.soon{background:#a8405f;color:#fff;font-weight:700;font-size:18px;padding:14px 28px;border-radius:99px;line-height:1.4}
+.side{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,460px);gap:clamp(24px,5vw,90px);align-items:center;max-width:1180px;margin-inline:auto}.side .t{display:grid;gap:22px;justify-items:start;padding-block:40px}.side>img{width:100%;height:auto;align-self:end}.flush{padding-bottom:0}.hero{padding-top:10px}
+.icons{background:#ffeedd;color:#553018}.try{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:clamp(26px,5vw,80px);align-items:center;margin-top:36px}.chips{display:flex;flex-wrap:wrap;gap:12px}.chips button{font:700 18px/1.3 var(--body);color:inherit;background:#fff;border:2px solid #e9c7a5;border-radius:99px;padding:12px 22px;min-height:48px;cursor:pointer}.chips button:hover{border-color:#b5652b}.chips button[aria-pressed=true]{background:#b5542b;border-color:#b5542b;color:#fff}
+.day{background:#fff;border-radius:26px;padding:20px 22px 24px;box-shadow:0 12px 30px #b5652b26;display:grid;gap:8px}.day b{font:500 40px/1 var(--head)}.day img{width:150px;height:150px;object-fit:contain;justify-self:center}.day span{background:#ffe3cc;border-radius:8px;padding:6px 12px;font-weight:700;min-height:39px}
+@keyframes pop{0%{transform:scale(.5) rotate(-12deg)}60%{transform:scale(1.12)}100%{transform:none}}.day img.pop{animation:pop .4s}
+.sheet{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:18px 14px;margin-top:52px}.sheet img{width:100%;aspect-ratio:1;object-fit:contain}
+.pair{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr))}.pair>div{padding:clamp(48px,6vw,84px) clamp(20px,3vw,48px) 0;display:grid;gap:12px;align-content:space-between;justify-items:center;text-align:center}.pair h2{font-size:clamp(25px,2.7vw,34px)}.pair p{text-align:center}.pair>div>img{width:calc(100% + 2*clamp(20px,3vw,48px));max-width:none;margin:22px calc(-1*clamp(20px,3vw,48px)) 0;height:clamp(520px,52vw,680px);object-fit:cover;object-position:50% 0}
+.big{color:#244433}.wid{color:#5b2438}.notes{background:#fffaf5}.notes dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px clamp(24px,4vw,56px);margin:36px 0 0}dt{font:500 21px/1.4 var(--head)}dd{margin:8px 0 0}
+.end{background:#a8405f;color:#fff;text-align:center}.end .in{display:grid;gap:18px;justify-items:center}.end p{text-align:center}.end img{width:112px;border-radius:25px}
+@media(max-width:820px){.side{grid-template-columns:minmax(0,1fr)}.side .t{padding-block:0}.side>img{width:min(430px,100%);justify-self:center}.flip>img{order:2}.try{grid-template-columns:minmax(0,1fr)}.day{width:min(300px,100%);justify-self:center}.sheet{grid-template-columns:repeat(6,minmax(0,1fr))}.sheet li:nth-child(n+25){display:none}.pair{grid-template-columns:minmax(0,1fr)}.notes dl{grid-template-columns:minmax(0,1fr)}}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "MellowCal", "operatingSystem": "iOS", "applicationCategory": "UtilitiesApplication", "description": "予定を書くとイラストがつくカレンダーアプリ。12色のテーマ、大きな文字のシンプルモード、ウィジェット。全機能無料（広告あり）。iPhone・iPad向けに近日公開。", "image": "https://skyblue-cocktail.github.io/mellowcal/img/og.jpg", "author": {"@type": "Organization", "name": "SkyBlue Cocktail"}}</script>
+</head>
+<body>
+<nav><a href="../../aetherwing/ja/index.html">エーテルウィング</a><a href="../../healing-canvas/ja/index.html">ヒーリングキャンバス</a><a href="../../moon-bunny/ja/index.html">月うさぎのお餅屋さん</a><a href="../../jjakjjaki/ja/index.html">くつした大脱出</a><a class="lang" href="../en/index.html" lang="en" hreflang="en">English</a></nav>
+<main>
+<header class="band hero flush"><div class="side"><div class="t"><h1>毎日ひらきたくなる、かわいいカレンダー。</h1>
+<p>MellowCalは、いつものAppleカレンダーの予定を、イラストと好きな色で見せてくれるカレンダーアプリです。</p>
+<p class="soon">App Storeで近日公開</p><p class="fine">iPhone・iPad対応、iOS 18以降。全機能無料、画面下に広告があります。広告は一度のお支払いで消せます（月額課金ではありません）。</p></div><img src="../img/main_ja.webp" alt="花のイラストが入ったピンクの月表示カレンダー" loading="eager" width=760 height=1304></div></header>
+<section class="band icons"><div class="in"><h2>予定を書くと、イラストがつきます。</h2>
+<div class="try"><div><p style="margin-bottom:22px">ためしに予定をひとつ選んでみてください。イラストは100種類以上、自分の写真もアイコンにできます。</p><div class="chips"><button type="button" data-i="dentist" aria-pressed="true">歯医者</button><button type="button" data-i="birthday" aria-pressed="false">誕生日</button><button type="button" data-i="ramen" aria-pressed="false">ラーメン</button><button type="button" data-i="movie" aria-pressed="false">映画</button><button type="button" data-i="yoga" aria-pressed="false">ヨガ</button><button type="button" data-i="haircut" aria-pressed="false">美容院</button><button type="button" data-i="coffee" aria-pressed="false">コーヒー</button></div></div>
+<div class="day" aria-live="polite"><b>18</b><img id="pic" src="../img/i_dentist.webp" alt=""><span id="ev">歯医者</span></div></div><ul class="sheet"><li><img src="../img/i_cat.webp" alt="" loading="lazy"></li><li><img src="../img/i_cherry-blossom.webp" alt="" loading="lazy"></li><li><img src="../img/i_croissant.webp" alt="" loading="lazy"></li><li><img src="../img/i_train.webp" alt="" loading="lazy"></li><li><img src="../img/i_sushi.webp" alt="" loading="lazy"></li><li><img src="../img/i_bubble-tea.webp" alt="" loading="lazy"></li><li><img src="../img/i_gift.webp" alt="" loading="lazy"></li><li><img src="../img/i_rainbow.webp" alt="" loading="lazy"></li><li><img src="../img/i_camping.webp" alt="" loading="lazy"></li><li><img src="../img/i_dog.webp" alt="" loading="lazy"></li><li><img src="../img/i_christmas.webp" alt="" loading="lazy"></li><li><img src="../img/i_reading.webp" alt="" loading="lazy"></li><li><img src="../img/i_bicycle.webp" alt="" loading="lazy"></li><li><img src="../img/i_bakery.webp" alt="" loading="lazy"></li><li><img src="../img/i_airplane.webp" alt="" loading="lazy"></li><li><img src="../img/i_cake.webp" alt="" loading="lazy"></li><li><img src="../img/i_plant-care.webp" alt="" loading="lazy"></li><li><img src="../img/i_karaoke.webp" alt="" loading="lazy"></li><li><img src="../img/i_beach.webp" alt="" loading="lazy"></li><li><img src="../img/i_bento.webp" alt="" loading="lazy"></li><li><img src="../img/i_soccer.webp" alt="" loading="lazy"></li><li><img src="../img/i_music.webp" alt="" loading="lazy"></li><li><img src="../img/i_wedding.webp" alt="" loading="lazy"></li><li><img src="../img/i_sunshine.webp" alt="" loading="lazy"></li><li><img src="../img/i_snow.webp" alt="" loading="lazy"></li><li><img src="../img/i_yoga.webp" alt="" loading="lazy"></li></ul></div></section>
+<section class="pair" style="--n:2"><div style="background:#deeaf4;color:#1e3f5c"><div><h2>気分で選べる12色のテーマ</h2><p>好きな色でオリジナルも作れます。</p></div><img src="../img/themes_ja.webp" alt="青いテーマのカレンダー" loading="lazy" width=760 height=1301></div><div style="background:#ffefc5;color:#5a4412"><div><h2>背景イラストは17種類</h2><p>自分の写真も背景にできます。</p></div><img src="../img/pics_ja.webp" alt="犬のイラストが入った黄色いカレンダー" loading="lazy" width=760 height=1301></div></section>
+<section class="band big flush" style="background:#dce9de"><div class="side"><div class="t"><h2>文字が大きい、シンプルモード。</h2><p>日付も予定も、まとめて大きくなります。いちばん大きな文字でも月のかたちは崩れません。ご両親のiPhoneにもどうぞ。</p></div><img src="../img/large_ja.webp" alt="大きな文字のカレンダー" loading="lazy" width=760 height=1304></div></section>
+<section class="band wid" style="background:#f8d8e3"><div class="side"><div class="t"><h2>アプリを開かなくても、今日がわかる。</h2><p>今日の予定と今月のカレンダーを、ホーム画面のウィジェットに。アプリで選んだテーマのまま表示されます。</p></div><img src="../img/widgets_ja.webp" alt="今月と今日の予定のウィジェット" loading="lazy" width=760 height=1219></div></section>
+<section class="band notes"><div class="in"><h2>使う前に、知っておいてほしいこと。</h2><dl>
+<div><dt>予定はAppleカレンダーのまま</dt><dd>会員登録は不要です。予定が開発者に送信されることはありません。</dd></div>
+<div><dt>日本の祝日は、まだ表示できません</dt><dd>アプリの祝日表示は、今のところ韓国とインドネシアだけに対応しています。</dd></div>
+<div><dt>旧暦は韓国の暦です</dt><dd>日付の下に旧暦を表示したり、毎年の旧暦の誕生日を登録したりできます。</dd></div></dl></div></section>
+<section class="band end"><div class="in"><img src="../img/icon.webp" alt="" loading="lazy"><h2>もうすぐ、お届けします。</h2><p>ただいまApp Storeでの公開を準備しています。</p></div></section></main>
+<footer><span>© 2026 SkyBlue Cocktail</span><a href="https://skyblue-cocktail.github.io/mellowcal/">プライバシーポリシー</a><a href="https://skyblue-cocktail.github.io/">お問い合わせ</a></footer>
+<script>{const p=document.getElementById('pic'),v=document.getElementById('ev'),bs=[...document.querySelectorAll('.chips button')];for(const b of bs){new Image().src='../img/i_'+b.dataset.i+'.webp';b.onclick=()=>{bs.forEach(o=>o.setAttribute('aria-pressed',o===b));p.src='../img/i_'+b.dataset.i+'.webp';v.textContent=b.textContent;p.classList.remove('pop');void p.offsetWidth;p.classList.add('pop')}}}</script>
+</body>
+</html>
